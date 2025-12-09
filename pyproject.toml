@@ -1,0 +1,25 @@
+[project]
+name = "NPU-DepthStream"
+version = "0.1.0"
+description = "A small project that uses OpenVINO and the Intel® NPU to perform real-time depth estimation from webcam input."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "huggingface-hub>=0.36.0",
+  "opencv-python>=4.12.0.88",
+  "openvino>=2025.4.0",
+  "openvino-genai>=2025.4.0.0",
+  "transformers>=4.55.4",
+
+  # From Depth-Anything-V2 requirements
+  "torch>=2.9.1",
+  "torchvision>=0.24.1",
+]
+
+[dependency-groups]
+dev = ["pytest >=8.1.1,<9"]
+
+[tool.ruff.lint]
+select = ["ALL"]
+exclude = ["venv/", "build/", "dist/", 'test_*', "depth_anything_v2/"]
+ignore = ["D"]
