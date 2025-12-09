@@ -16,9 +16,6 @@ dependencies = [
   "torchvision>=0.24.1",
 ]
 
-[dependency-groups]
-dev = ["pytest >=8.1.1,<9"]
-
 [tool.ruff.lint]
 select = ["ALL"]
 exclude = ["venv/", "build/", "dist/", 'test_*', "depth_anything_v2/"]
